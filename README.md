@@ -109,4 +109,8 @@ This tool is intended for educational and authorized monitoring use only — for
 
 ## Author
 
-Built by [prince-raj-09](https://github.com/prince-raj-09) as part of a cybersecurity internship project.
+**Prince Raj**
+Cyber Security & Ethical Hacking Intern, Codtech IT Solutions Private Limited
+Intern ID: CITS2691
+
+GitHub: [prince-raj-09](https://github.com/prince-raj-09)
